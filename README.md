@@ -13,3 +13,4 @@ python3 run_regressions.py
 
 It will run each project `make` + executable, and produce a summary report.
 # Verifcation-Automation
+# Verification-Automation
